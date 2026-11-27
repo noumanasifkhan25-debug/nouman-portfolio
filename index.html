@@ -1,1 +1,530 @@
 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Nouman Asif Khan | Portfolio</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+:root {
+    --bg: #0b1120;
+    --card: #151f32;
+    --text: #ffffff;
+    --muted: #b8c4d6;
+    --blue: #38bdf8;
+}
+
+body.light {
+    --bg: #f1f5f9;
+    --card: #ffffff;
+    --text: #111827;
+    --muted: #475569;
+}
+
+body {
+    background: var(--bg);
+    color: var(--text);
+    font-family: Arial, sans-serif;
+    line-height: 1.7;
+    transition: 0.3s;
+}
+
+header {
+    background: var(--card);
+    padding: 25px 6%;
+    text-align: center;
+    border-radius: 0 0 25px 25px;
+}
+
+header h1 {
+    color: var(--blue);
+    font-size: 32px;
+}
+
+nav {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 18px;
+    margin-top: 18px;
+}
+
+nav a {
+    color: var(--text);
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: var(--blue);
+}
+
+section {
+    max-width: 1100px;
+    margin: auto;
+    padding: 65px 7%;
+}
+
+h2 {
+    color: var(--blue);
+    font-size: 30px;
+    margin-bottom: 22px;
+}
+
+p {
+    color: var(--muted);
+    font-size: 17px;
+}
+
+.hero {
+    text-align: center;
+    padding-top: 110px;
+    padding-bottom: 110px;
+}
+
+.hero h2 {
+    font-size: 40px;
+}
+
+.hero h3 {
+    font-size: 25px;
+    margin: 15px 0;
+}
+
+#typing {
+    color: var(--blue);
+}
+
+.card {
+    background: var(--card);
+    padding: 28px;
+    border-radius: 18px;
+    margin: 20px 0;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.12);
+}
+
+.card h3 {
+    color: var(--blue);
+    margin-bottom: 12px;
+}
+
+.btn {
+    display: inline-block;
+    background: var(--blue);
+    color: #07111e;
+    padding: 12px 23px;
+    border-radius: 10px;
+    text-decoration: none;
+    font-weight: bold;
+    margin: 12px 5px;
+    border: none;
+    cursor: pointer;
+}
+
+.btn:hover {
+    opacity: 0.8;
+}
+
+.skills {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.skill {
+    background: var(--card);
+    padding: 12px 20px;
+    border-radius: 10px;
+    border: 1px solid var(--blue);
+}
+
+.social a {
+    display: inline-block;
+    color: var(--blue);
+    text-decoration: none;
+    margin: 10px;
+    font-weight: bold;
+}
+
+footer {
+    background: var(--card);
+    text-align: center;
+    padding: 25px;
+}
+
+#topBtn {
+    position: fixed;
+    bottom: 25px;
+    right: 20px;
+    width: 55px;
+    height: 55px;
+    border: none;
+    border-radius: 50%;
+    background: var(--blue);
+    color: #07111e;
+    font-size: 25px;
+    display: none;
+    cursor: pointer;
+}
+
+.whatsapp {
+    position: fixed;
+    bottom: 95px;
+    right: 18px;
+    background: #25D366;
+    color: white;
+    padding: 13px 17px;
+    border-radius: 30px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+@media(max-width:600px) {
+    header h1 {
+        font-size: 26px;
+    }
+
+    nav {
+        gap: 12px;
+    }
+
+    nav a {
+        font-size: 14px;
+    }
+
+    .hero h2 {
+        font-size: 29px;
+    }
+
+    section {
+        padding: 45px 6%;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>Nouman Portfolio</h1>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#education">Education</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#social">TikTok</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <button class="btn" id="themeBtn" onclick="toggleTheme()">
+        ☀️ Light Mode
+    </button>
+</header>
+
+<!-- HOME -->
+<section class="hero" id="home">
+
+    <h2>Hello, I'm Nouman Asif Khan</h2>
+
+    <h3>
+        I'm a <span id="typing"></span>
+    </h3>
+
+    <p>
+        Welcome to my personal portfolio website.
+        I am a student who loves technology,
+        gaming and creating new projects.
+    </p>
+
+    <a href="#about" class="btn">Explore My Portfolio</a>
+    <a href="#contact" class="btn">Contact Me</a>
+
+</section>
+
+<!-- ABOUT -->
+<section id="about">
+
+    <h2>About Me</h2>
+
+    <div class="card">
+        <h3>Personal Introduction</h3>
+
+        <p>
+            My name is Nouman Asif Khan.
+            I am a student and beginner web developer.
+            I enjoy learning HTML, CSS and JavaScript.
+            I love exploring technology and creating
+            creative digital projects.
+        </p>
+    </div>
+
+</section>
+
+<!-- EDUCATION -->
+<section id="education">
+
+    <h2>My Education</h2>
+
+    <div class="card">
+        <h3>Student</h3>
+
+        <p>
+            I am continuing my education and
+            learning new things every day.
+        </p>
+    </div>
+
+    <div class="card">
+        <h3>Web Development</h3>
+
+        <p>
+            Learning HTML, CSS and JavaScript
+            to improve my web development skills.
+        </p>
+    </div>
+
+</section>
+
+<!-- SKILLS -->
+<section id="skills">
+
+    <h2>My Skills</h2>
+
+    <div class="skills">
+        <div class="skill">HTML</div>
+        <div class="skill">CSS</div>
+        <div class="skill">JavaScript</div>
+        <div class="skill">Website Design</div>
+        <div class="skill">Creative Thinking</div>
+        <div class="skill">Gaming</div>
+        <div class="skill">Learning Technology</div>
+    </div>
+
+</section>
+
+<!-- PROJECTS -->
+<section id="projects">
+
+    <h2>My Projects</h2>
+
+    <div class="card">
+        <h3>Personal Portfolio Website</h3>
+
+        <p>
+            My personal website where visitors
+            can learn about me, my skills and projects.
+        </p>
+
+        <a class="btn"
+           href="https://noumanasifkhan25-debug.github.io/nouman-portfolio/"
+           target="_blank">
+           View Portfolio
+        </a>
+    </div>
+
+    <div class="card">
+        <h3>Educational Website</h3>
+
+        <p>
+            A learning project focused on
+            educational content and website development.
+        </p>
+    </div>
+
+    <div class="card">
+        <h3>Gaming Project</h3>
+
+        <p>
+            Exploring creative gaming ideas
+            and digital projects.
+        </p>
+    </div>
+
+</section>
+
+<!-- SOCIAL MEDIA -->
+<section id="social">
+
+    <h2>My Social Media</h2>
+
+    <div class="card social">
+
+        <h3>Connect With Me</h3>
+
+        <a href="https://www.tiktok.com/"
+           target="_blank">
+           TikTok Profile
+        </a>
+
+        <p>
+            Follow my social media profile
+            to see my content.
+        </p>
+
+    </div>
+
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+
+    <h2>Contact Me</h2>
+
+    <div class="card">
+
+        <h3>Let's Connect!</h3>
+
+        <p>
+            Have a question or want to contact me?
+            You can connect with me through WhatsApp.
+        </p>
+
+        <!-- Replace YOURNUMBER with your WhatsApp number -->
+        <a class="btn"
+           href="https://wa.me/YOURNUMBER"
+           target="_blank">
+           WhatsApp Me
+        </a>
+
+    </div>
+
+</section>
+
+<footer>
+
+    <p>
+        © 2026 Nouman Asif Khan.
+        All Rights Reserved.
+    </p>
+
+    <p>Made with HTML, CSS and JavaScript ❤️</p>
+
+</footer>
+
+<!-- FLOATING WHATSAPP BUTTON -->
+<a class="whatsapp"
+   href="https://wa.me/YOURNUMBER"
+   target="_blank">
+   ☎ WhatsApp
+</a>
+
+<!-- BACK TO TOP -->
+<button id="topBtn" onclick="goTop()">↑</button>
+
+<script>
+
+// TYPING ANIMATION
+
+const words = [
+    "Student",
+    "Web Developer",
+    "Creative Learner",
+    "Future Developer"
+];
+
+let wordIndex = 0;
+let charIndex = 0;
+let deleting = false;
+
+function typeEffect() {
+
+    const current = words[wordIndex];
+
+    document.getElementById("typing").textContent =
+        current.substring(0, charIndex);
+
+    if (!deleting && charIndex < current.length) {
+        charIndex++;
+        setTimeout(typeEffect, 120);
+    }
+
+    else if (deleting && charIndex > 0) {
+        charIndex--;
+        setTimeout(typeEffect, 60);
+    }
+
+    else {
+        deleting = !deleting;
+
+        if (!deleting) {
+            wordIndex = (wordIndex + 1) % words.length;
+        }
+
+        setTimeout(typeEffect, 800);
+    }
+}
+
+typeEffect();
+
+
+// DARK AND LIGHT MODE
+
+function toggleTheme() {
+
+    document.body.classList.toggle("light");
+
+    const button = document.getElementById("themeBtn");
+
+    if (document.body.classList.contains("light")) {
+
+        button.textContent = "🌙 Dark Mode";
+
+        localStorage.setItem("portfolioTheme", "light");
+
+    } else {
+
+        button.textContent = "☀️ Light Mode";
+
+        localStorage.setItem("portfolioTheme", "dark");
+    }
+}
+
+
+// SAVE THEME
+
+if (localStorage.getItem("portfolioTheme") === "light") {
+
+    document.body.classList.add("light");
+
+    document.getElementById("themeBtn").textContent =
+        "🌙 Dark Mode";
+}
+
+
+// BACK TO TOP BUTTON
+
+window.onscroll = function() {
+
+    const button = document.getElementById("topBtn");
+
+    if (window.scrollY > 250) {
+        button.style.display = "block";
+    } else {
+        button.style.display = "none";
+    }
+};
+
+function goTop() {
+
+    window.scrollTo({
+        top: 0,
+        behavior: "smooth"
+    });
+}
+
+</script>
+
+</body>
+  </html>
+
+
